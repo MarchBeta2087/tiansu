@@ -1,0 +1,12 @@
+{
+  "title": "甜酥",
+  "version_tag": "v1.0",
+  "type": "project",
+  "children": [
+    { "name": "profile.md", "type": "file" },
+    { "name": "pet_phrase.md", "type": "file" },
+    { "name": "life_experience.md", "type": "file" },
+    { "name": "current_situation.md", "type": "file" },
+    { "name": "details.md", "type": "file" }
+  ]
+}
