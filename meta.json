@@ -1,6 +1,6 @@
 {
   "title": "甜酥",
-  "version_tag": "v2.0.0",
+  "version_tag": "v2.1.0",
   "type": "project",
   "children": [
     { "name": "profile.md", "type": "file" },
